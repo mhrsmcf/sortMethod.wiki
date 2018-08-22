@@ -9,7 +9,7 @@ public class BubbleSort {
 	
 	public static void main(String[] args) {
 		
-	int[] array1 = new int[] {5,15,14,13,2,1,1,13,88,192,10};
+	 int[] array1 = new int[] {5,15,14,13,2,1,1,13,88,192,10};
         int[] array2 = new int[] {51,15,-14,13,-2,1,1,13,88,201,10};
         int[] array3 = new int[] {3,-15,14,-13,2,1,1,13,88,303,10};
         int[] array4 = new int[] {-5,15,-14,13,2,1,-1,13,88,404,10};
